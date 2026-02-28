@@ -1,0 +1,6 @@
+/**
+ * Model.find()
+ * filter «Object|ObjectId»
+ * [projection] «Object|String|Array[String]» optional fields to return, see Query.prototype.select()
+ *[options] «Object»
+ */
